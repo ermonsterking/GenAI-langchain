@@ -1,0 +1,20 @@
+# LangChain Core
+langchain
+langchain-core
+
+# Groq for open source
+langchain-groq
+
+
+# streamlit for ui 
+
+streamlit
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+# 
